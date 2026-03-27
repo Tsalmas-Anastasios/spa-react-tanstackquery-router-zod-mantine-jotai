@@ -1,61 +1,70 @@
 {
-  "name": "spa-react-tanstackquery-router-zod-mantine-jotai",
-  "version": "1.0.0",
-  "description": "Template for SPA app using React, Tanstack Query, Tanstack Router, Zod validation, Mantine UI Framework and Jotai state management",
-  "keywords": [
-    "react",
-    "jotai",
-    "mantine",
-    "tanstack",
-    "zod"
-  ],
-  "homepage": "https://github.com/Tsalmas-Anastasios/spa-react-tanstackquery-router-zod-mantine-jotai#readme",
-  "bugs": {
-    "url": "https://github.com/Tsalmas-Anastasios/spa-react-tanstackquery-router-zod-mantine-jotai/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Tsalmas-Anastasios/spa-react-tanstackquery-router-zod-mantine-jotai.git"
-  },
-  "license": "MIT",
-  "author": "Anastasios Tsalmas",
-  "type": "module",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "devDependencies": {
-    "@eslint/css": "^1.0.0",
-    "@eslint/js": "^9.39.4",
-    "@tanstack/devtools-vite": "^0.6.0",
-    "@tanstack/react-query-devtools": "^5.95.2",
-    "@types/node": "^25.5.0",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^6.0.1",
-    "concurrently": "^9.2.1",
-    "eslint": "^9.39.4",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-import-resolver-typescript": "^4.4.4",
-    "eslint-plugin-import": "^2.32.0",
-    "eslint-plugin-jest": "^29.15.1",
-    "eslint-plugin-react": "^7.37.5",
-    "eslint-plugin-react-hooks": "^7.0.1",
-    "eslint-plugin-simple-import-sort": "^12.1.1",
-    "eslint-plugin-sonarjs": "^4.0.2",
-    "eslint-plugin-testing-library": "^7.16.2",
-    "eslint-plugin-unicorn": "^63.0.0",
-    "husky": "^9.1.7",
-    "jsdom": "^29.0.1",
-    "postcss": "^8.5.8",
-    "postcss-preset-mantine": "^1.18.0",
-    "postcss-simple-vars": "^7.0.1",
-    "prettier": "^3.8.1",
-    "typescript": "^6.0.2",
-    "vite": "^8.0.3"
-  },
-  "engines": {
-    "node": "^24",
-    "npm": "^11"
-  }
+    "name": "spa-react-tanstackquery-router-zod-mantine-jotai",
+    "version": "1.0.0",
+    "description": "Template for SPA app using React, Tanstack Query, Tanstack Router, Zod validation, Mantine UI Framework and Jotai state management",
+    "keywords": [
+        "react",
+        "jotai",
+        "mantine",
+        "tanstack",
+        "zod"
+    ],
+    "homepage": "https://github.com/Tsalmas-Anastasios/spa-react-tanstackquery-router-zod-mantine-jotai#readme",
+    "bugs": {
+        "url": "https://github.com/Tsalmas-Anastasios/spa-react-tanstackquery-router-zod-mantine-jotai/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Tsalmas-Anastasios/spa-react-tanstackquery-router-zod-mantine-jotai.git"
+    },
+    "license": "MIT",
+    "author": "Anastasios Tsalmas",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "front:dev": "vite dev --port 3000",
+        "front:build": "vite build",
+        "front:preview": "vite preview",
+        "format": "prettier . --check",
+        "format:fix": "prettier . --write",
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix",
+        "tsc": "tsc --noEmit",
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "prepare": "husky"
+    },
+    "devDependencies": {
+        "@eslint/css": "^1.0.0",
+        "@eslint/js": "^9.39.4",
+        "@tanstack/devtools-vite": "^0.6.0",
+        "@tanstack/react-query-devtools": "^5.95.2",
+        "@types/node": "^25.5.0",
+        "@types/react": "^19.2.14",
+        "@types/react-dom": "^19.2.3",
+        "@vitejs/plugin-react": "^6.0.1",
+        "concurrently": "^9.2.1",
+        "eslint": "^9.39.4",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-import-resolver-typescript": "^4.4.4",
+        "eslint-plugin-import": "^2.32.0",
+        "eslint-plugin-jest": "^29.15.1",
+        "eslint-plugin-react": "^7.37.5",
+        "eslint-plugin-react-hooks": "^7.0.1",
+        "eslint-plugin-simple-import-sort": "^12.1.1",
+        "eslint-plugin-sonarjs": "^4.0.2",
+        "eslint-plugin-testing-library": "^7.16.2",
+        "eslint-plugin-unicorn": "^63.0.0",
+        "husky": "^9.1.7",
+        "jsdom": "^29.0.1",
+        "postcss": "^8.5.8",
+        "postcss-preset-mantine": "^1.18.0",
+        "postcss-simple-vars": "^7.0.1",
+        "prettier": "^3.8.1",
+        "typescript": "^6.0.2",
+        "vite": "^8.0.3"
+    },
+    "engines": {
+        "node": "^24",
+        "npm": "^11"
+    }
 }
