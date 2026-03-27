@@ -1,0 +1,27 @@
+{
+  "name": "spa-react-tanstackquery-router-zod-mantine-jotai",
+  "version": "1.0.0",
+  "description": "Template for SPA app using React, Tanstack Query, Tanstack Router, Zod validation, Mantine UI Framework and Jotai state management",
+  "keywords": [
+    "react",
+    "jotai",
+    "mantine",
+    "tanstack",
+    "zod"
+  ],
+  "homepage": "https://github.com/Tsalmas-Anastasios/spa-react-tanstackquery-router-zod-mantine-jotai#readme",
+  "bugs": {
+    "url": "https://github.com/Tsalmas-Anastasios/spa-react-tanstackquery-router-zod-mantine-jotai/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tsalmas-Anastasios/spa-react-tanstackquery-router-zod-mantine-jotai.git"
+  },
+  "license": "MIT",
+  "author": "Anastasios Tsalmas",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
