@@ -1,1 +1,1 @@
-# spa-react-tanstackquery-router-zod-mantine-jotai
+# Template SPA Project for REACT
