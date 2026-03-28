@@ -131,7 +131,7 @@ src/features/awesome-feature
 +-- utils       # utility functions for a specific feature
 ```
 
-## Integrate the TailwindCSS inside the project
+## Integrate TailwindCSS inside the project
 
 The TailwindCSS is optional and not already integrated with this app. This app is built with perspective of integrating the TailwindCSS inside the project.
 In order to achieve this you should follow these steps:
