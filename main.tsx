@@ -8,8 +8,8 @@ import { setupRouterSsrQueryIntegration } from '@tanstack/react-router-ssr-query
 import { Provider as JotaiProvider } from 'jotai';
 import { createRoot } from 'react-dom/client';
 
-import { GenericErrorComponent } from '~/components/genericErrorComponent.tsx';
-import { queryClient } from '#trpc/client.ts';
+import { GenericErrorComponent } from '~/components/generic-error-component.component';
+import { queryClient } from '~/queries/client.queries';
 
 import { routeTree } from './routeTree.gen';
 
@@ -47,6 +47,6 @@ if (!rootElement.innerHTML) {
                     </JotaiProvider>
                 </QueryClientProvider>
             </ModalsProvider>
-        </MantineProvider>,
+        </MantineProvider>
     );
 }
