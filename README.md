@@ -8,7 +8,7 @@
 2. Open the project's directory either on a terminal or inside an IDE (like Visual Studio Code)
 3. **[Follow this step only if you opened the project inside an IDE]** Open a terminal inside the IDE
 4. Run the command `nvm use`. This command gets the node's version located inside the `.nvmrc` file and use it inside the terminal.
-5. Run the command `nvm i` in order to install all dependencies and devDependencies.
+5. Run the command `npm i` in order to install all dependencies and devDependencies.
 6. Copy-Paste the content of the `.env.example` inside the git-ignored `.env` file.
 
 ### Setup the app's information
@@ -131,7 +131,7 @@ src/features/awesome-feature
 +-- utils       # utility functions for a specific feature
 ```
 
-## Integrate the TailwindCSS inside the project
+## Integrate TailwindCSS inside the project
 
 The TailwindCSS is optional and not already integrated with this app. This app is built with perspective of integrating the TailwindCSS inside the project.
 In order to achieve this you should follow these steps:
