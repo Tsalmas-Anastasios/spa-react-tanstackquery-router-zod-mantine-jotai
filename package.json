@@ -1,6 +1,6 @@
 {
     "name": "spa-react-tanstackquery-router-zod-mantine-jotai",
-    "version": "1.0.0",
+    "version": "1.0.2",
     "description": "Template for SPA app using React, Tanstack Query, Tanstack Router, Zod validation, Mantine UI Framework and Jotai state management",
     "keywords": [
         "react",
@@ -34,11 +34,11 @@
         "prepare": "husky"
     },
     "dependencies": {
-        "@mantine/core": "^8.3.18",
-        "@mantine/form": "^8.3.18",
-        "@mantine/hooks": "^8.3.18",
-        "@mantine/modals": "^8.3.18",
-        "@mantine/notifications": "^8.3.18",
+        "@mantine/core": "^9.4.1",
+        "@mantine/form": "^9.4.1",
+        "@mantine/hooks": "^9.4.1",
+        "@mantine/modals": "^9.4.1",
+        "@mantine/notifications": "^9.4.1",
         "@tabler/icons-react": "^3.41.0",
         "@tanstack/react-devtools": "^0.10.0",
         "@tanstack/react-form": "^1.28.5",
